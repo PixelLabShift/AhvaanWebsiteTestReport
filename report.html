@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Registration Form Test Report</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background: #f9f9f9;
+        }
+        h1 {
+            color: #333;
+        }
+        .summary {
+            margin-bottom: 20px;
+            padding: 10px;
+            background: #eee;
+            border-radius: 5px;
+        }
+        .summary span {
+            font-weight: bold;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 30px;
+        }
+        th, td {
+            border: 1px solid #ccc;
+            padding: 8px;
+            text-align: left;
+        }
+        th {
+            background: #444;
+            color: #fff;
+        }
+        .pass {
+            background: #d4edda;
+            color: #155724;
+        }
+        .fail {
+            background: #f8d7da;
+            color: #721c24;
+        }
+    </style>
+</head>
+<body>
+    <h1>Registration Form Test Report</h1>
+
+    <div class="summary">
+        <p><span>Total Tests:</span> 5</p>
+        <p><span>Passed:</span> 2</p>
+        <p><span>Failed:</span> 3</p>
+        <p><span>Runtime:</span> 112.39 seconds</p>
+    </div>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Test Case</th>
+                <th>Input</th>
+                <th>Expected</th>
+                <th>Result</th>
+                <th>Notes</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr class="fail">
+                <td>test_001</td>
+                <td>eso4x19f584-ash.qky04x1773129191@test.com</td>
+                <td>Reject invalid email</td>
+                <td>Failed</td>
+                <td>Registered successfully with invalid email format</td>
+            </tr>
+            <tr class="fail">
+                <td>test_001</td>
+                <td>akjdkjahdkjdhakjdakdjjksd-ash.nk4yov1773129191@test.com</td>
+                <td>Reject unwanted strings</td>
+                <td>Failed</td>
+                <td>Registered successfully with unwanted name format</td>
+            </tr>
+            <tr class="fail">
+                <td>test_001</td>
+                <td>2emyl56f532-ash.ywu4oa1773129191@test.com</td>
+                <td>Reject invalid password length</td>
+                <td>Failed</td>
+                <td>Registered successfully with incorrect password length</td>
+            </tr>
+            <tr class="pass">
+                <td>test_002</td>
+                <td>Valid email + password</td>
+                <td>Register successfully</td>
+                <td>Passed</td>
+                <td>Correct behavior</td>
+            </tr>
+            <tr class="pass">
+                <td>test_003</td>
+                <td>Valid name + email</td>
+                <td>Register successfully</td>
+                <td>Passed</td>
+                <td>Correct behavior</td>
+            </tr>
+        </tbody>
+    </table>
+</body>
+</html>
